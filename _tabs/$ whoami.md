@@ -10,7 +10,7 @@ Dan — entusiasta de cibersegurança e privacidade na web
 ```
 
 Formado em **Cibersegurança** e com o **Google Cybersecurity Certificate** completo.
-Aqui documento CTFs — HackTheBox, TryHackMe e HackMyVM — e estudos práticos de segurança ofensiva, do nmap ao root.
+Aqui documento CTFs — HackTheBox, TryHackMe e HackMyVM — e estudos práticos de segurança.
 
 ## Interesses
 
